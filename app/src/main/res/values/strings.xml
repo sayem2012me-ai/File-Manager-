@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">File Manager</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_pdf_studio">PDF Studio</string>
+    <string name="tab_cleaner">Cleaner</string>
+    <string name="action_grant_access">Grant All Files Access</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_delete_permanently">Delete Permanently</string>
+    <string name="action_share">Share</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_move">Move</string>
+    <string name="action_extract_here">Extract Here</string>
+    <string name="action_extract_to_folder">Extract to Folder</string>
+    <string name="action_inspect_zip">Inspect Contents</string>
+    <string name="action_compress_zip">Compress to ZIP</string>
+    <string name="action_install_apk">Install APK</string>
+    <string name="action_save_downloads">Save Copy to Downloads</string>
+    <string name="perm_title">Allow All Files Access</string>
+    <string name="perm_body">File Manager needs All Files Access to browse folders, analyze storage, clean junk, extract ZIPs, and permanently delete files on your device.</string>
+    <string name="perm_privacy_note">100% private &amp; offline. All files stay on your device.</string>
+    <string name="search_hint">Deep search files, PDFs, APKs...</string>
+    <string name="pdf_studio_subtitle">Exact photos to PDF, offline &amp; private</string>
+</resources>

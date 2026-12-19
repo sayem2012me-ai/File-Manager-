@@ -1,0 +1,6 @@
+{
+  "name": "File Manager",
+  "description": "Fast Material 3 file manager with All Files Access, deep search, ZIP extract/compress, APK tools, storage analyzer, junk cleaner, built-in PDF viewer, and offline on-device PDF scanner & enhancer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
